@@ -83,9 +83,23 @@ For every major UI redesign task:
 7. Review the diff before final response.
 8. Rate the final UI against the checklist.
 
-Project workflow notes:
+### Choosing skills
 
-- For software tasks, apply the local `$karpathy-guidelines` skill when available so changes stay explicit, simple, scoped, and verified.
+Choose the smallest set of available skills that adds useful expertise to the task. Routine edits can proceed without a skill. Combine skills only when they cover distinct needs. Follow the user's instructions and the project's design and engineering constraints.
+
+| Task | Suggested skill |
+| --- | --- |
+| Visual design and polish | `design-taste-frontend` for new layouts or `impeccable` for refining existing UI |
+| Responsive layouts | `frontend-responsive-ui` |
+| Accessibility, keyboard navigation and form feedback | `frontend-a11y` |
+| Browser tests for key user journeys | `e2e-testing` |
+| Landing pages and form conversion | `cro` |
+| Analytics events and conversion goals | `conversion-tracking` |
+| Matching leads to ad clicks and campaigns | `attribution` |
+| Complex changes or refactors with unclear scope | `karpathy-guidelines` is optional when it helps clarify assumptions, limit changes or define checks |
+
+### Project workflow notes
+
 - Keep changes focused on the requested outcome and avoid unrelated refactors in the current dirty worktree.
 - For local development, prefer `npm run dev -- --webpack --port 3004`.
 - Avoid Turbopack in dev unless the user explicitly asks to revisit it; previous dev-mode runs had dependency resolution issues from the parent `/Projects` folder.
